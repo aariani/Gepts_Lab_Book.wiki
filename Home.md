@@ -6,5 +6,5 @@ In this wiki I will collect various script and protocols used in my project in t
 
 ### Lab Protocols
 
-* [[GBS Library Preparation]] (144 multiplexing)
+* [[GBS Genotyping Libraries]] (144 multiplexing)
 
