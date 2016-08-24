@@ -4,5 +4,7 @@ In this wiki I will collect various script and protocols used in my project in t
 
 ## Contents
 
-### Protocols
+### Lab Protocols
+
+* [[GBS Library Preparation]] (144 multiplexing)
 
