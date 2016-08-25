@@ -8,3 +8,6 @@ In this wiki I will collect various scripts and Lab protocols used in my project
 
 * [[Illumina Genotyping]]
 
+### Genotyping
+
+### Data visualization
