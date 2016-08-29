@@ -9,6 +9,7 @@ See the [Gepts Lab webpages] (http://www.plantsciences.ucdavis.edu/gepts/geptsla
 ### Lab Protocols
 
 * [[Illumina Genotyping]]
+* [[EMS mutagenesis]]
 
 ### Bio-informatics
 
