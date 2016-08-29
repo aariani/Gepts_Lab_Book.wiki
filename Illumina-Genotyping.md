@@ -1,4 +1,4 @@
-## Protocols for GBS genotyping libraries
+## Protocols for preparing GBS genotyping libraries
 
 Include DNA extraction, quantification and library preparation
 
