@@ -13,4 +13,6 @@ See the [Gepts Lab webpages] (http://www.plantsciences.ucdavis.edu/gepts/geptsla
 
 ### Bio-informatics
 
+* [[GBS Raw Reads Preprocessing]]
+
 ### Data visualization
