@@ -14,6 +14,6 @@ See the [Gepts Lab webpages](http://www.plantsciences.ucdavis.edu/gepts/geptslab
 ### Bio-informatics
 
 * [[GBS Raw Reads Preprocessing]]
-* [[SNP calling scripts]]
+* [[SNPs calling scripts]]
 
 ### Data visualization
