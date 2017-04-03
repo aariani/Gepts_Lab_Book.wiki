@@ -1,0 +1,1 @@
+## SNPs calling pipelines using NGSEP
